@@ -4,3 +4,4 @@ Disallow: /indesign/
 Disallow: /visit-dubai/
 Disallow: /books/
 Disallow: /icons/
+Disallow: /games/
