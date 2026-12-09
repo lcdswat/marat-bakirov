@@ -1,0 +1,3 @@
+# Keep repository metadata inaccessible over HTTP, including nested .git paths.
+RewriteEngine On
+RewriteRule (^|/)\.git(?:/|$) - [F,L,NC]
